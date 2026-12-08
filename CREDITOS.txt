@@ -1,0 +1,11 @@
+Texturas del resource pack de Chemohost (colecciones de trabajos)
+
+- DawnLike - 16x16 Universal Rogue-like tileset v1.81, por DragonDePlatino, con la paleta de DawnBringer.
+  Licencia CC-BY 4.0. https://opengameart.org/content/dawnlike-16x16-universal-rogue-like-tileset-v181
+  Usado (recortado y recoloreado) en gemas, partes de mobs y reliquias. Platino está escondido en algún lado.
+- 16x16 Food, por ARoachIFoundOnMyPillow. Licencia CC0. https://opengameart.org/content/16x16-food
+  Usado (y recoloreado) en frutas y cosechas.
+- 16 x 16 Monster Items, por ARoachIFoundOnMyPillow. Licencia CC0. https://opengameart.org/content/16-x-16-monster-items
+  Usado (y recoloreado) en partes de mobs y reliquias.
+- CC0 Gem Icons (set de ETTiNGRiNDER). Licencia CC0. https://opengameart.org/content/cc0-gem-icons
+  Usado (recoloreado) en gemas.
