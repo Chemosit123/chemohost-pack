@@ -9,3 +9,5 @@ Texturas del resource pack de Chemohost (colecciones de trabajos)
   Usado (y recoloreado) en partes de mobs y reliquias.
 - CC0 Gem Icons (set de ETTiNGRiNDER). Licencia CC0. https://opengameart.org/content/cc0-gem-icons
   Usado (recoloreado) en gemas.
+
+leviatan.png: imagen del Leviatán aportada para el servidor, reducida a 48×48.
